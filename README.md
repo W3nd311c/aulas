@@ -9,11 +9,10 @@ Aulas de Sistemas em Tempo Real e Embarcados, Organização e Arquitetura de Com
 - [Desenvolvimento Web](desenvolvimento-web/) — 27 apresentação(ões), 27 PDF, 24 PPTX
 - [Lógica de Programação](logica-de-programacao/) — 15 apresentação(ões), 15 PDF, 14 PPTX
 - [Desenvolvimento de Interfaces](desenvolvimento-de-interfaces/) — 4 apresentação(ões), 4 PDF, 3 PPTX
-- [Outros](outros/) — 3 apresentação(ões), 3 PDF, 3 PPTX
 
 ## Formatos
 
-Cada aula está disponível em PDF (84 arquivos). O formato PPTX está disponível para 71 aulas; as demais são grandes demais para a exportação do Google Slides (erro `exportSizeLimitExceeded`) e ficam disponíveis apenas em PDF — isso está indicado no README de cada disciplina.
+Cada aula está disponível em PDF (81 arquivos). O formato PPTX está disponível para 68 aulas; as demais são grandes demais para a exportação do Google Slides (erro `exportSizeLimitExceeded`) e ficam disponíveis apenas em PDF — isso está indicado no README de cada disciplina.
 
 ## Autor
 
