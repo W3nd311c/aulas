@@ -4,6 +4,14 @@ Aulas da disciplina de Lógica de Programação. Cada aula está disponível par
 
 Total: 15 apresentação(ões).
 
+## Portfólio — Introdução à Lógica de Programação (livro)
+
+Portfólio da disciplina em formato de livro digital: um caderno interativo em Python com 313 células, do primeiro contato com a programação até projetos completos — variáveis, tipos de dados, print, listas, números primos, condicionais, laço FOR, o projeto Cinema Privativo de Hotel e estatística (probabilidades de loterias, regra ASD-STE100 e gráfico de pizza).
+
+Autor: Wendell da Silva Cruzeiro · Publicado em dezembro de 2026.
+
+Download: [Notebook (.ipynb)](portfolio/Portfolio_Logica_de_Programacao.ipynb) · [Livro em PDF](portfolio/Portfolio_Logica_de_Programacao.pdf) · [Sobre o livro](portfolio/README.md)
+
 ## Aula 1 - Lógica de Programação
 
 Aula de abertura da disciplina: apresenta a ementa — lógica de programação, interpretação de problemas, algoritmos e identificadores. O professor apresenta sua trajetória em Física, robótica e tecnologia. Define o que é programar: resolver problemas com algoritmos.

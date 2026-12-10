@@ -7,7 +7,7 @@ Aulas de Sistemas em Tempo Real e Embarcados, Organização e Arquitetura de Com
 - [Sistemas em Tempo Real e Embarcados](sistemas-em-tempo-real-e-embarcados/) — 29 apresentação(ões), 29 PDF, 24 PPTX
 - [Organização e Arquitetura de Computadores](organizacao-e-arquitetura-de-computadores/) — 6 apresentação(ões), 6 PDF, 3 PPTX
 - [Desenvolvimento Web](desenvolvimento-web/) — 27 apresentação(ões), 27 PDF, 24 PPTX
-- [Lógica de Programação](logica-de-programacao/) — 15 apresentação(ões), 15 PDF, 14 PPTX
+- [Lógica de Programação](logica-de-programacao/) — 15 apresentação(ões), 15 PDF, 14 PPTX, mais o [Portfólio — Introdução à Lógica de Programação (livro)](logica-de-programacao/portfolio/) em notebook (.ipynb) e PDF
 - [Desenvolvimento de Interfaces](desenvolvimento-de-interfaces/) — 4 apresentação(ões), 4 PDF, 3 PPTX
 
 ## Formatos
