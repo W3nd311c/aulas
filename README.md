@@ -9,8 +9,8 @@ Aulas de Sistemas em Tempo Real e Embarcados, Organização e Arquitetura de Com
 - [Desenvolvimento Web](desenvolvimento-web/) — 27 apresentação(ões), 27 PDF, 24 PPTX
 - [Lógica de Programação](logica-de-programacao/) — 15 apresentação(ões), 15 PDF, 14 PPTX, mais o [Portfólio — Introdução à Lógica de Programação (livro)](logica-de-programacao/portfolio/) em notebook (.ipynb) e PDF
 - [Desenvolvimento de Interfaces](desenvolvimento-de-interfaces/) — 4 apresentação(ões), 4 PDF, 3 PPTX
-- [Arquitetura de Computadores (IDP)](arquitetura-de-computadores-idp/) — 4 apresentação(ões), 4 PDF, 4 PPTX (semestres 25.1 e 25.2)
-- [Oficina de Equipamentos de TI (IDP)](oficina-de-equipamentos-de-ti/) — 35 apresentação(ões), 35 PDF, 35 PPTX (semestres 25.1 e 25.2)
+- [Arquitetura de Computadores (IDP)](arquitetura-de-computadores-idp/) — 5 apresentação(ões), 5 PDF, 5 PPTX (semestres 25.1 e 25.2)
+- [Oficina de Equipamentos de TI (IDP)](oficina-de-equipamentos-de-ti/) — 34 apresentação(ões), 34 PDF, 34 PPTX (semestres 25.1 e 25.2)
 
 ## Formatos
 

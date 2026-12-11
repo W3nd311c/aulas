@@ -1286,8 +1286,8 @@
   {
     "id": "1QmGTdUGbsXpR843JGMgLoewux9u8Zhj-",
     "title": "Aula 26  - INTRODUÇÃO À VISÃO COMPUTACIONAL",
-    "discipline": "Oficina de Equipamentos de TI",
-    "folder": "oficina-de-equipamentos-de-ti/25.1",
+    "discipline": "Arquitetura de Computadores",
+    "folder": "arquitetura-de-computadores-idp/25.1",
     "modified": "2025-11-17",
     "text": "Introdução à visão computacional e ao reconhecimento facial: importância e aplicações (drones, contagem automatizada, diferenciação de cores) e comparação entre OpenCV e MediaPipe. Traz a instalação das bibliotecas, código para abrir a câmera com OpenCV e a atividade de reconhecer as mãos e contar os dedos.",
     "pdf_ok": true,

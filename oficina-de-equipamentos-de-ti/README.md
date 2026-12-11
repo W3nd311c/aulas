@@ -2,7 +2,7 @@
 
 Aulas da disciplina de Oficina de Equipamentos de TI ministradas no IDP — Instituto Brasileiro de Ensino, Desenvolvimento e Pesquisa, em 2025. Cada aula está disponível para download em PDF e PPTX.
 
-Total: 35 apresentação(ões).
+Total: 34 apresentação(ões).
 
 ## Semestre 25.1
 
@@ -137,12 +137,6 @@ Download: [PDF](25.1/Aula%2024%20%20-%20ORGANIZA%C3%87%C3%83O%20CAMPUS%20PARTY.p
 Introdução ao display LCD 16x2 (16 colunas e 2 linhas) em projetos com Arduino: o que é, montagem do circuito e programação. Inclui um jogo em sala, com anotação de pontuações e recorde da turma.
 
 Download: [PDF](25.1/Aula%2025%20%20-%20Display%2016x2.pdf) · [PPTX](25.1/Aula%2025%20%20-%20Display%2016x2.pptx)
-
-### Aula 26  - INTRODUÇÃO À VISÃO COMPUTACIONAL
-
-Introdução à visão computacional e ao reconhecimento facial: importância e aplicações (drones, contagem automatizada, diferenciação de cores) e comparação entre OpenCV e MediaPipe. Traz a instalação das bibliotecas, código para abrir a câmera com OpenCV e a atividade de reconhecer as mãos e contar os dedos.
-
-Download: [PDF](25.1/Aula%2026%20%20-%20INTRODU%C3%87%C3%83O%20%C3%80%20VIS%C3%83O%20COMPUTACIONAL.pdf) · [PPTX](25.1/Aula%2026%20%20-%20INTRODU%C3%87%C3%83O%20%C3%80%20VIS%C3%83O%20COMPUTACIONAL.pptx)
 
 ### Aula 27  - Display 16x2 (Parte II)
 
